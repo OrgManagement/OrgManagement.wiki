@@ -16,6 +16,7 @@ Use cases:
 - Intuitive for new users
 - CAS login or some other simple login system
 
+## Club Admin
 John Greer, 22 y/o Senior at RPI getting his B.S. in GSAS
 John runs the board games club at RPI, while the club doesn't have a massive number of elected positions or even volunteers he has been looking for easier ways to manage the club and plan for events.
 
