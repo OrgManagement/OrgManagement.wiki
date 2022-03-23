@@ -1,4 +1,7 @@
-# General Fraternity User
+# User Personas
+In order to get a more complete understanding of the design challenges that accompany this project, we have developed several personas as a baseline for design workflows and decision making
+
+## General Fraternity User
 Nick, 21 y/o Junior at RPI with a major in Mechanical Engineering
 
 Nick is the current house manager and the rush chair of his fraternity. He wants to make sure that all the work he's done for making new cleaning instructions and planning new rush events gets remembered and reused in the future.
@@ -12,3 +15,12 @@ Use cases:
 - Calendar with the ability to create event templates/details
 - Intuitive for new users
 - CAS login or some other simple login system
+
+John Greer, 22 y/o Senior at RPI getting his B.S. in GSAS
+John runs the board games club at RPI, while the club doesn't have a massive number of elected positions or even volunteers he has been looking for easier ways to manage the club and plan for events.
+
+Use cases:
+- [CRUD] members
+- Announce events
+- Schedule members to attend events
+- Manage gameboard inventories
