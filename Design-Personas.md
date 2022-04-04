@@ -25,3 +25,16 @@ Use cases:
 - Announce events
 - Schedule members to attend events
 - Manage gameboard inventories
+
+## General Club User
+Rob, 20 y/o Senior at RPI with a major in Computer Science
+
+Rob is the current president of his club. He wants to ensure that the work the club has done towards planning events and recruiting new members does not disappear when he graduates, so that future generations of the club can use it.
+
+Until now, the organization of the club information has been scattered between paper documents and different google drive accounts, so information is easily forgotten about. Rob wants to be able to have all of this information in one place and make it easy for other members to take what he's done and use it in future events.
+
+Use cases:
+- Needs a knowledge base that he can organize
+- Calendar with the ability to create internal and external event templates/details
+- CAS login or some other simple login system
+- Easy to get new members introduced to the club
